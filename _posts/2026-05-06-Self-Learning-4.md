@@ -107,7 +107,7 @@ We can calculate different surface energy as shown below ($E_{Pt}=-210.31075246\
 
 ---
 
-#### 3. Pt(110) is known experimentally to reconstruct into the so-called missing row reconstruction. In this reconstruction, alternate rows from the top layer of the surface in a ($2\times 1$) surface unit cell are missing. Use a supercell defined by a ($2\times 1$) surface unit cell of Pt(110) to compute the surface energy of the unreconstructed and reconstructed surfaces. Why does this comparison need to be made based on surface energy rather than simply based on the total energy of the supercells? Are your results consistent with the experimental observations? Use similar calculations to predict whether a similar reconstruction would be expected to exist for Cu(110).
+##### 3. Pt(110) is known experimentally to reconstruct into the so-called missing row reconstruction. In this reconstruction, alternate rows from the top layer of the surface in a ($2\times 1$) surface unit cell are missing. Use a supercell defined by a ($2\times 1$) surface unit cell of Pt(110) to compute the surface energy of the unreconstructed and reconstructed surfaces. Why does this comparison need to be made based on surface energy rather than simply based on the total energy of the supercells? Are your results consistent with the experimental observations? Use similar calculations to predict whether a similar reconstruction would be expected to exist for Cu(110).
 
 _**<u style="color:var(--global-theme-color)">Reference Results:</u>**_
 
@@ -129,7 +129,7 @@ Given the limited computing power of my equipment, redundant calculations are om
 
 ---
 
-#### 4. Perform calculations to determine the preferred binding site foratomic O on Pt(111) using ordered overlayers with coverages of 0.25 and 0.33 ML. Does the adsorption energy increase or decrease as the surface coverage is increased?
+##### 4. Perform calculations to determine the preferred binding site foratomic O on Pt(111) using ordered overlayers with coverages of 0.25 and 0.33 ML. Does the adsorption energy increase or decrease as the surface coverage is increased?
 
 _**<u style="color:var(--global-theme-color)">Reference Results:</u>**_
 
