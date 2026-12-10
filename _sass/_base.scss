@@ -948,6 +948,18 @@ code {
   padding: 3px 3px;
 }
 
+code.inline-color-preview::before {
+  content: "";
+  display: inline-block;
+  width: 0.75em;
+  height: 0.75em;
+  margin-right: 0.4em;
+  vertical-align: -0.05em;
+  background-color: var(--inline-preview-color);
+  border: 1px solid rgba(128, 128, 128, 0.6);
+  border-radius: 2px;
+}
+
 // Transitioning Themes
 html.transition,
 html.transition *,

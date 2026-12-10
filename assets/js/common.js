@@ -1,4 +1,14 @@
 $(document).ready(function () {
+  // Preview standalone hex colors without adding markup to Markdown source.
+  document.querySelectorAll("article code").forEach(function (code) {
+    const color = code.textContent.trim();
+    if (code.closest("pre") || code.children.length || !/^#(?:[0-9a-f]{3,4}|[0-9a-f]{6}|[0-9a-f]{8})$/i.test(color)) {
+      return;
+    }
+    code.classList.add("inline-color-preview");
+    code.style.setProperty("--inline-preview-color", color);
+  });
+
   // add toggle functionality to abstract, award and bibtex buttons
   $("a.abstract").click(function () {
     $(this).parent().parent().find(".abstract.hidden").toggleClass("open");
