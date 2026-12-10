@@ -115,7 +115,17 @@ ninja.data = [{
           section: "News",},{id: "news-my-research-on-accident-tolerant-fuel-with-nanodiamond-coatings-has-been-published-in-small-you-can-find-the-doi-and-abstract-on-my-publications-page",
           title: 'My research on accident tolerant fuel with nanodiamond coatings has been published in...',
           description: "",
-          section: "News",},{
+          section: "News",},{id: "projects-ningk-dashboard",
+          title: 'Ningk Dashboard',
+          description: "Bringing project navigation and daily planning into Visual Studio Code.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/ningk-dashboard/";
+            },},{id: "projects-ningk-theme",
+          title: 'Ningk Theme',
+          description: "A graphite dark theme and a warm, paper-like light theme for Visual Studio Code.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/ningk-theme/";
+            },},{
         id: 'social-email',
         title: 'email',
         section: 'Socials',
